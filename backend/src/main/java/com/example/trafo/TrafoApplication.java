@@ -11,6 +11,7 @@ import java.util.Map;
 
 @SpringBootApplication
 @RestController
+@EnableAsync
 public class TrafoApplication {
 
     private final ProductRepository productRepository;

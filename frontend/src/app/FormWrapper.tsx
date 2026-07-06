@@ -15,7 +15,7 @@ export default function FormWrapper() {
         fetch("http://127.0.0.1:8080/api/payment/create-payment-intent", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ amount: 2100, currency: "USD" }),
+            body: JSON.stringify({ amount: 2100, currency: "pln" }),
         })
             .then((res) => {
                 if (!res.ok) throw new Error("Backend zwrócił błąd połączenia");

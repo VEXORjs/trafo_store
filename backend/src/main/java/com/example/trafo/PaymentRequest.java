@@ -3,6 +3,7 @@ package com.example.trafo;
 public class PaymentRequest {
     private Long amount;
     private String currency;
+    private String email;
 
     public PaymentRequest() {}
 
@@ -24,5 +25,13 @@ public class PaymentRequest {
 
     public void setCurrency(String currency) {
         this.currency = currency;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
     }
 }
